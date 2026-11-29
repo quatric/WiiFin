@@ -83,3 +83,11 @@ Pull requests, bug reports and ideas are welcome:
 
 This project is licensed under the **GPLv3**.
 See the [LICENSE](LICENSE) file for more details.
+
+
+---
+
+## Contact
+
+- Email: quatricsoftware@gmail.com
+- Discord: https://discord.gg/GDsUqK498S
